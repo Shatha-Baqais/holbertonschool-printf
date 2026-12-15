@@ -64,3 +64,46 @@ Percent: %
 ## Authors
 
 See the [AUTHORS](AUTHORS) file.olbertonschool-printf
+## Testing Examples
+
+Print a character:
+
+```c
+_printf("%c", 'A');
+```
+
+Expected output: A
+
+Print a string:
+
+```c
+_printf("%s", "Hello");
+```
+
+Expected output: Hello
+
+Print a percent sign:
+
+```c
+_printf("%%");
+```
+
+Expected output: %
+
+Print multiple arguments:
+
+```c
+_printf("%s %c", "Hello", 'A');
+```
+
+Expected output: Hello A
+
+## Return Value Example
+
+```c
+int len;
+
+len = _printf("Hello");
+```
+
+Expected return value: 5
